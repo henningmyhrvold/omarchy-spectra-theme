@@ -33,7 +33,8 @@ omarchy theme set spectra
 | `shell.toml` | Colors, transparency and borders for the bar, menus, popups, notifications, password prompt, lock screen and image picker. |
 | `btop.theme` | btop's own colors, with a see-through background. |
 | `chromium.theme` | Pure black browser frame. |
-| `ghostty.conf` | Ghostty colors, font size, padding and opacity. These win over `~/.config/ghostty/config`. `omarchy theme install` skips this file and generates a colors-only one. |
+| `ghostty.conf` | All Ghostty settings: colors, font size, padding, opacity, blur and shell. These win over `~/.config/ghostty/config`, which stays Omarchy's own. `omarchy theme install` skips this file and generates a colors-only one. |
+| `ghostty-blur.css` | Turns on the blur behind Ghostty. Loaded by `ghostty.conf`. |
 | `backgrounds/` | The original Spectra wallpapers. |
 | `preview.png` | The picture in the theme picker. |
 

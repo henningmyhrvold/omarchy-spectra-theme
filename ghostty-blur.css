@@ -1,0 +1,5 @@
+/* GTK only asks Hyprland to blur behind a see-through window under a
+   backdrop-filter. Hyprland's own blur settings decide how it looks. */
+window {
+  backdrop-filter: blur(20px);
+}
