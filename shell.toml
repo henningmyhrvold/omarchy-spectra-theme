@@ -5,7 +5,6 @@
 
 [bar]
 background = "#1a1b1e"
-#background-alpha = 0.78
 background-alpha = 0.4
 text = "#eaeaef"
 active = "#7ca5ff"
@@ -31,7 +30,6 @@ normal-color = "foreground"
 normal-fill-alpha = 0.04
 normal-border = "#eaeaef"
 normal-border-alpha = 0.14
-#normal-border-width = 1
 normal-border-width = 2
 hover-cursor-color = "foreground"
 hover-cursor-fill-alpha = 0.09
@@ -54,7 +52,6 @@ selection-fill-alpha = 0.30
 [popups]
 background = "#1a1b1e"
 background-alpha = 0.4
-#background-alpha = 0.88
 text = "#eaeaef"
 border = "hyprland.active-border-foreground"
 border-alpha = 0.60
@@ -62,7 +59,6 @@ border-width = 2
 
 [tooltip]
 background = "#1a1b1e"
-#background-alpha = 0.95
 background-alpha = 0.4
 text = "#eaeaef"
 border = "hyprland.active-border-foreground"
@@ -78,25 +74,8 @@ border-alpha = 0.60
 border-width = 2
 countdown = "#7ca5ff"
 
-[launcher]
-background = "#1a1b1e"
-#background-alpha = 0.88
-background-alpha = 0.4
-text = "#eaeaef"
-border = "hyprland.active-border-foreground"
-border-alpha = 0.60
-border-width = 2
-scrim = "#101114"
-scrim-alpha = 0.18
-selected-background = "#7ca5ff"
-selected-background-alpha = 0.14
-selected-text = "#eaeaef"
-selected-border = "#b2c3ff"
-selected-border-alpha = 0.30
-
 [menu]
 background = "#1a1b1e"
-#background-alpha = 0.88
 background-alpha = 0.4
 text = "#eaeaef"
 border = "hyprland.active-border-foreground"
@@ -113,7 +92,6 @@ selected-border-alpha = 0.30
 [polkit]
 background = "#1a1b1e"
 background-alpha = 0.4
-#background-alpha = 0.94
 text = "#eaeaef"
 text-error = "#ef5d67"
 border = "hyprland.active-border"
@@ -139,8 +117,6 @@ selection = "#7ca5ff"
 selection-alpha = 0.35
 
 [image-picker]
-scrim = "#101114"
-scrim-alpha = 0.30
 text = "#eaeaef"
 selected-border = "#7ca5ff"
 selected-border-alpha = 0.90
